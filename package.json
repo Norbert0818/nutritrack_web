@@ -1,1 +1,6 @@
-{"name":"nutritrack-meal-bridge","private":true,"version":"1.0.0","type":"module","scripts":{"test":"node --test test/*.test.js"}}
+{
+  "name": "nutritrack-bridge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module"
+}

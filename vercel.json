@@ -3,7 +3,10 @@
   "framework": null,
   "buildCommand": null,
   "outputDirectory": ".",
-  "rewrites": [{ "source": "/log-meal", "destination": "/index.html" }],
+  "rewrites": [
+    { "source": "/log-meal", "destination": "/index.html" },
+    { "source": "/auth-confirmed", "destination": "/auth-confirmed.html" }
+  ],
   "headers": [{ "source": "/(.*)", "headers": [
     { "key": "Referrer-Policy", "value": "no-referrer" },
     { "key": "X-Content-Type-Options", "value": "nosniff" },

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>NutriTrack · AI import</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header><span class="brand">N<span>•</span> NutriTrack</span><nav aria-label="Language"><button data-lang="hu">HU</button><button data-lang="ro">RO</button><button data-lang="en">EN</button></nav></header>
+    <section class="intro"><span class="eyebrow" id="eyebrow"></span><h1 id="title"></h1><p id="intro"></p></section>
+    <section id="meal" hidden>
+      <article class="card">
+        <p class="muted" id="mealLabel"></p><h2 id="name"></h2>
+        <div class="calories"><strong id="kcal"></strong><span>kcal</span></div>
+        <dl id="nutrients"></dl>
+        <p class="muted" id="confidence"></p><p id="assumptions"></p>
+      </article>
+      <a class="primary" id="open"></a>
+      <p class="muted" id="openHelp"></p>
+      <button class="secondary" id="copy"></button>
+      <p id="copyHelp"></p>
+      <textarea id="json" readonly aria-label="NutriTrack JSON" spellcheck="false"></textarea>
+      <p role="status" id="status"></p>
+    </section>
+    <section class="card" id="empty"><p id="emptyText"></p></section>
+    <footer id="privacy"></footer>
+  </main>
+</body>
+</html>
